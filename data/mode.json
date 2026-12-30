@@ -1,7 +1,7 @@
 {
  "mode": "paused",
  "why": "API failed 2 runs in a row.",
- "errors": 101,
+ "errors": 102,
  "cautious_since": null,
- "updated": "2026-12-30T07:50:03.295709+00:00"
+ "updated": "2026-12-30T15:59:20.516352+00:00"
 }
